@@ -1,0 +1,32 @@
+.background1{
+  background-color: rgb(255, 39, 39) ; 
+  color: white;
+}
+.text{
+    font-weight: bolder;
+}
+.type1{
+    display: inline-block;
+}
+.photo1{
+    height: 250px;
+    width: 250px;
+}
+.row{
+    margin: 75px;
+}
+.logo{
+    color: rgb(255, 39, 39);
+    font-size: 100px;
+}
+.background2{
+    background-color: lightgrey;
+}
+.photo{
+    width: 400px;
+    height: 330px;
+}
+.background3{
+    height: 750px;
+    width: 1500px;
+}
